@@ -54,44 +54,48 @@
 1. Open a powershell session and connect to Azure.
 2. Run the following code to check for unassigned disks:
 
-`$subsscriptions = @(
-    "xxx-xxx-xxx",
-    "xxx-xxx-xxx",
-    "xxx-xxx-xxx",
-    "xxx-xxx-xxx"
-)
+`$subsscriptions = @(`
+    `"xxx-xxx-xxx",`
+    `"xxx-xxx-xxx",`
+    `"xxx-xxx-xxx",`
+    `"xxx-xxx-xxx"`
+`)`
 
-$table = @()
+`$table = @()`
 
-foreach ($subscription in $subscriptions){
+`foreach ($subscription in $subscriptions){`
 
-    set-azcontext -Subscription 
-    $subscription.name
+    `set-azcontext -Subscription `
+    `$subscription.name`
 
-    $disks = Get-AzDisk | ? {$_.DiskState -eq "Unattached"} | select name, resourcegroupname
+    `$disks = Get-AzDisk | ? {$_.DiskState -eq "Unattached"} | select name, resourcegroupname`
 
-    foreach ($disk in $disks){
+    `foreach ($disk in $disks){`
      
-        $sub = Get-AzContext
-        $props = @{
+        `$sub = Get-AzContext`
+        `$props = @{`
 
-            'Subscription' = $sub.Subscription.Name
-            'Disk' = $disk.Name
-            'Size' = $disk.DiskSizeGB
-            'Resource Group Name' = $disk.ResourceGroupName
+            `'Subscription' = $sub.Subscription.Name`
+            `'Disk' = $disk.Name`
+            `'Size' = $disk.DiskSizeGB`
+            `'Resource Group Name' = $disk.ResourceGroupName`
 
-        }
+        `}`
 
 
 
-        $obj = New-Object -TypeName PSObject -Property $props
+        `$obj = New-Object -TypeName PSObject -Property $props`
 
-        $table += $obj
+        `$table += $obj`
 
-    }
+    `}`
 
-    Start-Sleep -Seconds 10
+    `Start-Sleep -Seconds 10`
 
-}
+`}`
 
-$table | export-csv -Path ""`
+`$table | export-csv -Path ""`
+
+3. Open up a JIRA ticket and attach the csv to it.
+
+[decission - further handling of the ticket]
