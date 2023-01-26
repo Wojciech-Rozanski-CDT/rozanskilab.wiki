@@ -5,3 +5,7 @@
 # Backup Alerts should be configured
 
 # All resource groups and resources should have mandatory tags assigned
+
+# A Policy Compliance Tracker should be created
+
+# A Priviliged Role Assignment tracker should be created
