@@ -1,4 +1,4 @@
-# Check for priviliged role assignments
+# Audit priviliged role assignments
 
 1. Log on to Azure.
 2. Navigate to Subscriptions.
