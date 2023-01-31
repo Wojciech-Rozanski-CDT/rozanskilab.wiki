@@ -9,3 +9,5 @@
 # A Policy Compliance Tracker should be created
 
 # A Priviliged Role Assignment tracker should be created
+
+# Azure Active Directory Health Alerts should be configured
