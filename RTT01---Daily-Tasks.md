@@ -46,3 +46,5 @@ The primary Client Contact should be informed.
 3. Check for any alerts fired in the past 24 hours.
 
 For any alerts, a JIRA ticket should be opened.
+
+# Check Azure Active Directory Health
