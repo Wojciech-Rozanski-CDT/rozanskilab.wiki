@@ -1,3 +1,43 @@
+# Table of Contents
+- [Table of Contents](#table-of-contents)
+- [Customer Prerequisites](#customer-prerequisites)
+- [Access / Permission Level](#access--permission-level)
+- [Background](#background)
+- [Schedule / Process](#schedule--process)
+- [CHECKS](#checks)
+  - [Check for Planned Maintenance](#check-for-planned-maintenance)
+  - [Check for Policy Compliance](#check-for-policy-compliance)
+  - [Check for unassigned resources](#check-for-unassigned-resources)
+- [Escalation Contacts](#escalation-contacts)
+- [Client Contacts](#client-contacts)
+
+# Customer Prerequisites
+
+## For Customers with CDT Lighhouse Onboarded:
+- [x] Relevant CDT AAD-Groups added in customer Tenant
+
+## For Customers without CDT Lighthouse Onboardiong:
+- [x] Relevant User account in the Customer tenant with the required permissions
+
+# Access / Permission Level
+
+| Task                       | Required AAD role | Required RBAC role     |
+|----------------------------|-------------------|------------------------|
+| Planned Maintenance Check  | None              | Reader                 |
+| Policy Compliance Check    | None              | Reader                 |
+| Unassigned Resources Check | Reader            | Reader                 |
+
+# Background
+
+[Description needed]
+
+# Schedule / Process
+
+* Some of these tasks have to be performed every week starting xxx and going indefinitely until canceled by the customers squad lead.
+* These tasks should start on the first working day of the given week, and completed at latest until EOB on the second working day of the week.
+* Service Management ensures on-time completion of this ticket and that the assignee is available (no holiday/illness/OOO).
+* Book your efforts to `xxx` . If you do not have access to this, contact the customers Squad Lead or COO.
+
 # Check for planned maintenance
 
 1. Log on to Azure.
@@ -6,7 +46,7 @@
 4. Check if there are any maintenance windows planned which affect the Client's resources.
 5. If any found - raise a JIRA ticket.
 
-[decission - ticket details]
+If any planned maintenance is identified, the squad lead should be contaced immediately to ensure proper action is taken.
 
 # Check for policy compliance
 
@@ -47,7 +87,9 @@
 6. Repeat the process for all subscriptions.
 7. Create a JIRA ticket and assign all the csv files to it.
 
-[decision - how to communicate this to the customer]
+For any non-compliance resource found, a JIRA ticket dedicated to that resource should be raised. Based on the outcome of the ticket, the following actions might occur:
+- the resource will be remediated
+- a proper exception shall be raised with the ticket number in the description
 
 # Check for unassigned resources
 
@@ -98,4 +140,5 @@
 
 3. Open up a JIRA ticket and attach the csv to it.
 
-[decission - further handling of the ticket]
+If no unassigned resources have been found the ticket can be closed immediately with the appropriate comment.
+In case any unassigned resources are found, the squad lead and the Client should be notified. The contact on the Customer's side can be found by checking the appropriate tag of the Resource Group in which the unassigned resource is located.
