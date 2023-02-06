@@ -122,7 +122,7 @@ For any non-compliance resource found, a JIRA ticket dedicated to that resource 
 `}`
 `$table | export-csv -Path ""`
 
-3. Open up a JIRA ticket and attach the csv to it.
+3. Open up a JIRA ticket.
 
 If no unassigned resources have been found the ticket can be closed immediately with the appropriate comment.
-In case any unassigned resources are found, the squad lead and the Client should be notified. The contact on the Customer's side can be found by checking the appropriate tag of the Resource Group in which the unassigned resource is located.
+In case any unassigned resources are found, the csv should be uploaded and the squad lead and the Client should be notified. The contact on the Customer's side can be found by checking the appropriate tag of the Resource Group in which the unassigned resource is located.
