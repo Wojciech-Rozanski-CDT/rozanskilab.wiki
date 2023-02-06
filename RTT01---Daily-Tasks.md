@@ -8,6 +8,7 @@
   - [Check Backup Status](#check-backup-status)
   - [Check Service Health Status](#check-service-health-status)
   - [Check for Alerts](#check-for-alerts)
+  - [Check Azure AD Connect Health](#check-azure-active-directory-connect-health)
 - [Escalation Contacts](#escalation-contacts)
 - [Client Contacts](#client-contacts)
 
@@ -18,7 +19,6 @@
 
 ## For Customers without CDT Lighthouse Onboardiong:
 - [x] Relevant User account in the Customer tenant with the required permissions
----
 
 # Access / Permission Level
 
