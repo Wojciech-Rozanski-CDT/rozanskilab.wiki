@@ -1,4 +1,46 @@
-# Check Backup Status
+# Table of Contents
+- [Table of Contents](#table-of-contents)
+- [Customer Prerequisites](#customer-prerequisites)
+- [Access / Permission Level](#access--permission-level)
+- [Background](#background)
+- [Schedule / Process](#schedule--process)
+- [CHECKS](#checks)
+  - [Check Backup Status](#check-backup-status)
+  - [Check Service Health Status](#check-service-health-status)
+  - [Check for Alerts](#check-for-alerts)
+- [Escalation Contacts](#escalation-contacts)
+- [Client Contacts](#client-contacts)
+
+# Customer Prerequisites
+
+## For Customers with CDT Lighhouse Onboarded:
+- [x] Relevant CDT AAD-Groups added in customer Tenant
+
+## For Customers without CDT Lighthouse Onboardiong:
+- [x] Relevant User account in the Customer tenant with the required permissions
+---
+
+# Access / Permission Level
+
+| Task                 | Required AAD role | Required RBAC role     |
+|----------------------|-------------------|------------------------|
+| Backup Check         | None              | Reader / Backup Reader |
+| Service Health Check | None              | Reader                 |
+| AAD Health Check     | Reader            | None                   |
+
+# Background
+
+[Description needed]
+
+# Schedule / Process
+
+* Some of these tasks have to be performed every day starting xxx and going indefinitely until canceled by the customers squad lead.
+* Service Management ensures on-time completion of this ticket and that the assignee is available (no holiday/illness/OOO).
+* Book your efforts to `xxx` . If you do not have access to this, contact the customers Squad Lead or COO.
+
+#Checks
+
+## Check Backup Status
 
 1. Log on to Azure.
 2. (optional) If accessing the portail via a Lighthouse account, set the subscription filter to show subscriptions from the relevant Tenant only.
@@ -6,14 +48,9 @@
 4. Set the datasource type for Azure Virtual Machines.
 5. Check for any failed backups from the past 24 hours.
 6. Check if there are any instances with _protection stopped_.
-7. Reoeat steps 5 and 6 for all other datasources.
+7. Repeat steps 5 and 6 for all other datasources.
 
-In case any failed backup operations are noticed, a JIRA ticket should be raised.
-The Client Contact responsible for the failed backup operation needs to be informed. 
-
-[to add - contact methods]
-
-## Alternative Method - if Recovery Services Vault Diagnostics data is sent to a Log Analytics Workspace
+### Alternative Method - if Recovery Services Vault Diagnostics data is sent to a Log Analytics Workspace
 
 1. Log on to Azure.
 2. (optional) If accessing the portail via a Lighthouse account, set the subscription filter to show subscriptions from the relevant Tenant only.
@@ -28,16 +65,18 @@ The Client Contact responsible for the failed backup operation needs to be infor
 11. Click the three dots in the upper right hand corner of the generated table and export it to Excel
 12. Open a JIRA ticket and attach the exported Excel file
 
+In case any failed backup operations are noticed, a JIRA ticket should be raised.
+In case any Virtual Machine has _protection stopped_, a JIRA ticket should be raised.
+The Client Contact responsible for the failed backup operation needs to be informed. 
+
 # Check Service Health Status
 
 1. Log on to Azure.
-2. (optional) If accessing the portail via a Lighthouse account, set the subscription filter to show subscriptions from the relevant Tenant only.
+2. (optional) If accessing the portal via a Lighthouse account, set the subscription filter to show subscriptions from the relevant Tenant only.
 3. Check if there are active service health issues.
 
 In case of any service health issues, a JIRA ticket should be raised.
 The primary Client Contact should be informed.
-
-[to add - contact methods]
 
 # Check for Alerts
 
@@ -47,4 +86,15 @@ The primary Client Contact should be informed.
 
 For any alerts, a JIRA ticket should be opened.
 
-# Check Azure Active Directory Health
+# Check Azure Active Directory Connect Health
+
+1. Log on to Azure
+2. Navigate to Azure Active Directory
+3. Navigate to Azure AD Connect 
+
+# Escalation Contacts
+
+- Squad Lead
+- Azure Chapter
+
+# Client Contacts
