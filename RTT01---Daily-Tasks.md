@@ -63,7 +63,7 @@
 9. Select the workspace which is receiving the Recovery Services Vault diagnostic settings
 10. Set the time range to the last 24 hours. Ensure that Datasource Location, Job Operation and Job Status are all set to "All"
 11. Click the three dots in the upper right hand corner of the generated table and export it to Excel
-12. Open a JIRA ticket and attach the exported Excel file
+12. Upload the exported Excel file to [location]
 
 In case any failed backup operations are noticed, a JIRA ticket should be raised.
 In case any Virtual Machine has _protection stopped_, a JIRA ticket should be raised.
