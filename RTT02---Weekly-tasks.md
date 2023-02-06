@@ -102,40 +102,24 @@ For any non-compliance resource found, a JIRA ticket dedicated to that resource 
     `"xxx-xxx-xxx",`
     `"xxx-xxx-xxx"`
 `)`
-
 `$table = @()`
-
 `foreach ($subscription in $subscriptions){`
-
     `set-azcontext -Subscription `
     `$subscription.name`
-
     `$disks = Get-AzDisk | ? {$_.DiskState -eq "Unattached"} | select name, resourcegroupname`
-
     `foreach ($disk in $disks){`
-     
         `$sub = Get-AzContext`
         `$props = @{`
-
             `'Subscription' = $sub.Subscription.Name`
             `'Disk' = $disk.Name`
             `'Size' = $disk.DiskSizeGB`
             `'Resource Group Name' = $disk.ResourceGroupName`
-
         `}`
-
-
-
         `$obj = New-Object -TypeName PSObject -Property $props`
-
         `$table += $obj`
-
     `}`
-
     `Start-Sleep -Seconds 10`
-
 `}`
-
 `$table | export-csv -Path ""`
 
 3. Open up a JIRA ticket and attach the csv to it.
