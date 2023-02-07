@@ -1,7 +1,6 @@
 # Table of Contents
 - [Table of Contents](#table-of-contents)
 - [Customer Prerequisites](#customer-prerequisites)
-- [Access / Permission Level](#access--permission-level)
 - [Background](#background)
 - [Schedule / Process](#schedule--process)
 - [CHECKS](#checks)
@@ -20,14 +19,6 @@
 ## For Customers without CDT Lighthouse Onboardiong:
 - [x] Relevant User account in the Customer tenant with the required permissions
 
-# Access / Permission Level
-
-| Task                 | Required AAD role | Required RBAC role     |
-|----------------------|-------------------|------------------------|
-| Backup Check         | None              | Reader / Backup Reader |
-| Service Health Check | None              | Reader                 |
-| AAD Health Check     | Reader            | None                   |
-
 # Background
 
 [Description needed]
@@ -41,6 +32,12 @@
 #Checks
 
 ## Check Backup Status
+
+### # Access / Permission Level
+
+| Required AAD role | Required RBAC role     |
+|-------------------|------------------------|
+| None              | Reader / Backup Reader |
 
 1. Log on to Azure.
 2. (optional) If accessing the portail via a Lighthouse account, set the subscription filter to show subscriptions from the relevant Tenant only.
@@ -69,7 +66,13 @@ In case any failed backup operations are noticed, a JIRA ticket should be raised
 In case any Virtual Machine has _protection stopped_, a JIRA ticket should be raised.
 The Client Contact responsible for the failed backup operation needs to be informed. 
 
-# Check Service Health Status
+## Check Service Health Status
+
+### # Access / Permission Level
+
+| Required AAD role | Required RBAC role     |
+|-------------------|------------------------|
+| None              | Reader                 |
 
 1. Log on to Azure.
 2. (optional) If accessing the portal via a Lighthouse account, set the subscription filter to show subscriptions from the relevant Tenant only.
@@ -78,7 +81,13 @@ The Client Contact responsible for the failed backup operation needs to be infor
 In case of any service health issues, a JIRA ticket should be raised.
 The primary Client Contact should be informed.
 
-# Check for Alerts
+## Check for Alerts
+
+### # Access / Permission Level
+
+| Required AAD role | Required RBAC role     |
+|-------------------|------------------------|
+| None              | Reader                 |
 
 1. Log on to Azure.
 2. (optional) If accessing the portail via a Lighthouse account, set the subscription filter to show subscriptions from the relevant Tenant only.
@@ -86,7 +95,11 @@ The primary Client Contact should be informed.
 
 For any alerts, a JIRA ticket should be opened.
 
-# Check Azure Active Directory Connect Health
+## Check Azure Active Directory Connect Health
+
+| Required AAD role | Required RBAC role     |
+|-------------------|------------------------|
+| Reader            | None                   |
 
 1. Log on to Azure
 2. Navigate to Azure Active Directory
