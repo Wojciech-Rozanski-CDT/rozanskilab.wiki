@@ -4,10 +4,10 @@
 - [Background](#background)
 - [Schedule / Process](#schedule--process)
 - [CHECKS](#checks)
-  - [Check Backup Status](#check-backup-status)
-  - [Check Service Health Status](#check-service-health-status)
-  - [Check for Alerts](#check-for-alerts)
-  - [Check Azure AD Connect Health](#check-azure-active-directory-connect-health)
+  - [Check Backup Status](#rtt01.1-check-backup-status)
+  - [Check Service Health Status](#rtt01.2-check-service-health-status)
+  - [Check for Alerts](#rtt01.3-check-for-alerts)
+  - [Check Azure AD Connect Health](#rtt01.4-check-azure-active-directory-connect-health)
 - [Escalation Contacts](#escalation-contacts)
 - [Client Contacts](#client-contacts)
 
@@ -31,9 +31,9 @@
 
 # Checks
 
-## Check Backup Status
+## RTT01.1 Check Backup Status
 
-### # Access / Permission Level
+### Access / Permission Level
 
 | Required AAD role | Required RBAC role     |
 |-------------------|------------------------|
@@ -68,9 +68,9 @@ In case any failed backup operations are noticed, a JIRA ticket should be raised
 In case any Virtual Machine has _protection stopped_, a JIRA ticket should be raised.
 The Client Contact responsible for the failed backup operation needs to be informed. 
 
-## Check Service Health Status
+## RTT01.2 Check Service Health Status
 
-### # Access / Permission Level
+### Access / Permission Level
 
 | Required AAD role | Required RBAC role     |
 |-------------------|------------------------|
@@ -85,9 +85,9 @@ The Client Contact responsible for the failed backup operation needs to be infor
 In case of any service health issues, a JIRA ticket should be raised.
 The primary Client Contact should be informed.
 
-## Check for Alerts
+## RTT01.3 Check for Alerts
 
-### # Access / Permission Level
+### Access / Permission Level
 
 | Required AAD role | Required RBAC role     |
 |-------------------|------------------------|
@@ -101,7 +101,9 @@ The primary Client Contact should be informed.
 
 For any alerts, a JIRA ticket should be opened.
 
-## Check Azure Active Directory Connect Health
+## RTT01.4 Check Azure Active Directory Connect Health
+
+### Access / Permission Level
 
 | Required AAD role | Required RBAC role     |
 |-------------------|------------------------|
