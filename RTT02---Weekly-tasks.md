@@ -5,9 +5,9 @@
 - [Background](#background)
 - [Schedule / Process](#schedule--process)
 - [CHECKS](#checks)
-  - [Check for Planned Maintenance](#check-for-planned-maintenance)
-  - [Check for Policy Compliance](#check-for-policy-compliance)
-  - [Check for unassigned resources](#check-for-unassigned-resources)
+  - [RTT02-1 Check for Planned Maintenance](#rtt02-1-check-for-planned-maintenance)
+  - [RTT02-2 Check for Policy Compliance](#rtt02-2-check-for-policy-compliance)
+  - [RTT02-3 Check for unassigned resources](#rtt02-3-check-for-unassigned-resources)
 - [Escalation Contacts](#escalation-contacts)
 - [Client Contacts](#client-contacts)
 
@@ -18,14 +18,6 @@
 
 ## For Customers without CDT Lighthouse Onboardiong:
 - [x] Relevant User account in the Customer tenant with the required permissions
-
-# Access / Permission Level
-
-| Task                       | Required AAD role | Required RBAC role     |
-|----------------------------|-------------------|------------------------|
-| Planned Maintenance Check  | None              | Reader                 |
-| Policy Compliance Check    | None              | Reader                 |
-| Unassigned Resources Check | Reader            | Reader                 |
 
 # Background
 
@@ -38,7 +30,17 @@
 * Service Management ensures on-time completion of this ticket and that the assignee is available (no holiday/illness/OOO).
 * Book your efforts to `xxx` . If you do not have access to this, contact the customers Squad Lead or COO.
 
-# Check for planned maintenance
+# Checks
+
+## RTT02-1 Check for planned maintenance
+
+### Access / Permission Level
+
+| Required AAD role | Required RBAC role     |
+|-------------------|------------------------|
+| None              | Reader                 |
+
+### Steps
 
 1. Log on to Azure.
 2. Navigate to Service Health.
@@ -48,7 +50,15 @@
 
 If any planned maintenance is identified, the squad lead should be contaced immediately to ensure proper action is taken.
 
-# Check for policy compliance
+## RTT02-2 Check for policy compliance
+
+### Access / Permission Level
+
+| Required AAD role | Required RBAC role     |
+|-------------------|------------------------|
+| None              | Reader                 |
+
+### Steps
 
 1. Log on to Azure.
 2. Open the Azure Resource Graph Explorer.
@@ -91,7 +101,15 @@ For any non-compliance resource found, a JIRA ticket dedicated to that resource 
 - the resource will be remediated
 - a proper exception shall be raised with the ticket number in the description
 
-# Check for unassigned resources
+## RTT02-3 Check for unassigned resources
+
+### Access / Permission Level
+
+| Required AAD role | Required RBAC role     |
+|-------------------|------------------------|
+| None              | Reader                 |
+
+### Steps
 
 1. Open a powershell session and connect to Azure.
 2. Run the following code to check for unassigned disks:
