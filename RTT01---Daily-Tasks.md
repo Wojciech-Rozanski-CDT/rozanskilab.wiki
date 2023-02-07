@@ -29,7 +29,7 @@
 * Service Management ensures on-time completion of this ticket and that the assignee is available (no holiday/illness/OOO).
 * Book your efforts to `xxx` . If you do not have access to this, contact the customers Squad Lead or COO.
 
-#Checks
+# Checks
 
 ## Check Backup Status
 
@@ -38,6 +38,8 @@
 | Required AAD role | Required RBAC role     |
 |-------------------|------------------------|
 | None              | Reader / Backup Reader |
+
+### Steps
 
 1. Log on to Azure.
 2. (optional) If accessing the portail via a Lighthouse account, set the subscription filter to show subscriptions from the relevant Tenant only.
@@ -74,6 +76,8 @@ The Client Contact responsible for the failed backup operation needs to be infor
 |-------------------|------------------------|
 | None              | Reader                 |
 
+### Steps
+
 1. Log on to Azure.
 2. (optional) If accessing the portal via a Lighthouse account, set the subscription filter to show subscriptions from the relevant Tenant only.
 3. Check if there are active service health issues.
@@ -89,6 +93,8 @@ The primary Client Contact should be informed.
 |-------------------|------------------------|
 | None              | Reader                 |
 
+### Steps
+
 1. Log on to Azure.
 2. (optional) If accessing the portail via a Lighthouse account, set the subscription filter to show subscriptions from the relevant Tenant only.
 3. Check for any alerts fired in the past 24 hours.
@@ -100,6 +106,8 @@ For any alerts, a JIRA ticket should be opened.
 | Required AAD role | Required RBAC role     |
 |-------------------|------------------------|
 | Reader            | None                   |
+
+### Steps
 
 1. Log on to Azure
 2. Navigate to Azure Active Directory
