@@ -4,10 +4,10 @@
 - [Background](#background)
 - [Schedule / Process](#schedule--process)
 - [CHECKS](#checks)
-  - [RTT01.1 Check Backup Status](#rtt01.1-check-backup-status)
-  - [RTT01.2 Check Service Health Status](#rtt01.2-check-service-health-status)
-  - [RTT01.3 Check for Alerts](#rtt01.3-check-for-alerts)
-  - [RTT01.4 Check Azure AD Connect Health](#rtt01.4-check-azure-active-directory-connect-health)
+  - [RTT01-1 Check Backup Status](#rtt01-1-check-backup-status)
+  - [RTT01-2 Check Service Health Status](#rtt01-2-check-service-health-status)
+  - [RTT01-3 Check for Alerts](#rtt01-3-check-for-alerts)
+  - [RTT01-4 Check Azure AD Connect Health](#rtt01-4-check-azure-active-directory-connect-health)
 - [Escalation Contacts](#escalation-contacts)
 - [Client Contacts](#client-contacts)
 
@@ -31,7 +31,7 @@
 
 # Checks
 
-## RTT01.1 Check Backup Status
+## RTT01-1 Check Backup Status
 
 ### Access / Permission Level
 
@@ -68,7 +68,7 @@ In case any failed backup operations are noticed, a JIRA ticket should be raised
 In case any Virtual Machine has _protection stopped_, a JIRA ticket should be raised.
 The Client Contact responsible for the failed backup operation needs to be informed. 
 
-## RTT01.2 Check Service Health Status
+## RTT01-2 Check Service Health Status
 
 ### Access / Permission Level
 
@@ -85,7 +85,7 @@ The Client Contact responsible for the failed backup operation needs to be infor
 In case of any service health issues, a JIRA ticket should be raised.
 The primary Client Contact should be informed.
 
-## RTT01.3 Check for Alerts
+## RTT01-3 Check for Alerts
 
 ### Access / Permission Level
 
@@ -101,7 +101,7 @@ The primary Client Contact should be informed.
 
 For any alerts, a JIRA ticket should be opened.
 
-## RTT01.4 Check Azure Active Directory Connect Health
+## RTT01-4 Check Azure Active Directory Connect Health
 
 ### Access / Permission Level
 
