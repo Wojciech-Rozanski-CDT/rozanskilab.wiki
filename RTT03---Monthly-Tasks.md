@@ -1,13 +1,11 @@
 # Table of Contents
 - [Table of Contents](#table-of-contents)
 - [Customer Prerequisites](#customer-prerequisites)
-- [Access / Permission Level](#access--permission-level)
-- [Background](#background)
 - [Schedule / Process](#schedule--process)
 - [CHECKS](#checks)
-  - [Check Cost Management Recommendations](#check-cost-management-recommendations)
-  - [Check Reservation Utilization](#check-reservation-utilization)
-  - [Check Reservation Recommendations](#check-reservation-recommendations)
+  - [RTT03-1 Check Cost Management Recommendations](#rtt03-1-check-cost-management-recommendations)
+  - [RTT03-2 Check Reservation Utilization](#rtt03-2-check-reservation-utilization)
+  - [RTT03-2 Check Reservation Recommendations](#rtt03-2-check-reservation-recommendations)
 - [Escalation Contacts](#escalation-contacts)
 - [Client Contacts](#client-contacts)
 
@@ -19,18 +17,6 @@
 ## For Customers without CDT Lighthouse Onboardiong:
 - [x] Relevant User account in the Customer tenant with the required permissions
 
-# Access / Permission Level
-
-| Task                       | Required AAD role | Required RBAC role     |
-|----------------------------|-------------------|------------------------|
-| Planned Maintenance Check  | None              | Reader                 |
-| Policy Compliance Check    | None              | Reader                 |
-| Unassigned Resources Check | Reader            | Reader                 |
-
-# Background
-
-[Description needed]
-
 # Schedule / Process
 
 * Some of these tasks have to be performed every month starting xxx and going indefinitely until canceled by the customers squad lead.
@@ -40,7 +26,15 @@
 
 # Checks
 
-# Check Cost Management Recommendations
+## RTT03-1 Check Cost Management Recommendations
+
+### Access / Permission Level
+
+| Required AAD role | Required RBAC role     |
+|-------------------|------------------------|
+| None              | Reader                 |
+
+### Steps
 
 1. Log on to Azure.
 2. Navigate to Cost Management.
@@ -49,7 +43,15 @@
 
 [discussion - handling the JIRA ticket]
 
-# Check Reservation Utilization
+## RTT03-2 Check Reservation Utilization
+
+### Access / Permission Level
+
+| Required AAD role | Required RBAC role     |
+|-------------------|------------------------|
+| None              | Reader                 |
+
+### Steps
 
 1. Log on to Azure
 2. (optional) If accessing the portail via a Lighthouse account, set the subscription filter to show subscriptions from the relevant Tenant only.
@@ -58,7 +60,15 @@
 
 [decission - ticket handling]
 
-# Check Reservation Recommendations
+## RTT03-3 Check Reservation Recommendations
+
+### Access / Permission Level
+
+| Required AAD role | Required RBAC role     |
+|-------------------|------------------------|
+| None              | Reader                 |
+
+### Steps
 
 1. Log on to Azure
 2. (optional) If accessing the portail via a Lighthouse account, set the subscription filter to show subscriptions from the relevant Tenant only.
