@@ -1,4 +1,42 @@
-# Audit priviliged role assignments
+# Table of Contents
+- [Table of Contents](#table-of-contents)
+- [Customer Prerequisites](#customer-prerequisites)
+- [Background](#background)
+- [Schedule / Process](#schedule--process)
+- [CHECKS](#checks)
+  - [RTT04-1 Audit Priviliged Role Assignments](#rtt04-1-audit-priviliged-role-assignments)
+- [Escalation Contacts](#escalation-contacts)
+- [Client Contacts](#client-contacts)
+
+# Customer Prerequisites
+
+## For Customers with CDT Lighhouse Onboarded:
+- [x] Relevant CDT AAD-Groups added in customer Tenant
+
+## For Customers without CDT Lighthouse Onboardiong:
+- [x] Relevant User account in the Customer tenant with the required permissions
+
+# Background
+
+[Description needed]
+
+# Schedule / Process
+
+* Some of these tasks have to be performed every 3 months starting on the first working day of January, April, July and October and going indefinitely until canceled by the customers squad lead.
+* Service Management ensures on-time completion of this ticket and that the assignee is available (no holiday/illness/OOO).
+* Book your efforts to `xxx` . If you do not have access to this, contact the customers Squad Lead or COO.
+
+# Checks
+
+## Audit priviliged role assignments
+
+### Access / Permission Level
+
+| Required AAD role | Required RBAC role     |
+|-------------------|------------------------|
+| None              | Reader                 |
+
+### Steps
 
 1. Log on to Azure.
 2. Navigate to Subscriptions.
