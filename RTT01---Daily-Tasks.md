@@ -118,6 +118,7 @@ For any alerts, a JIRA ticket should be opened.
 1. Log on to Azure
 2. Navigate to Azure Active Directory
 3. Navigate to Azure AD Connect 
+4. Check the last sync time. By default the sync is done every 30 minutes. If there has been no synchronization for the past (24 hours?) a JIRA ticket needs to be raised.
 
 ## RTT01-5 Check Network Condition
 
