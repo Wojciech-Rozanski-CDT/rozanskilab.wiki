@@ -111,6 +111,8 @@
 9. Select the workspace which is receiving the Recovery Services Vault diagnostic settings
 10. Set the time range to the last 1 month. Ensure that Datasource Location, Job Operation and Job Status are all set to "All"
 11. Click the three dots in the upper right hand corner of the generated table and export it to Excel
-12. Upload the exported Excel file to [location]
+12. Navigate to the Usage tab. 
+13. Download the _Protected Instances Trend_, _Cloud Storage Trend_ and _Protected Instances and Storage by Billed Entity_ excel files.
+12. Upload the exported Excel files to [location]
 
 A JIRA ticket with the summarization should be raised. It should include all ticket numbers reported during the given month for failed backups. 
