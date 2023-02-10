@@ -4,9 +4,13 @@
 - [Schedule / Process](#schedule--process)
 - [CHECKS](#checks)
   - [RTT03-1 Check Cost Management Recommendations](#rtt03-1-check-cost-management-recommendations)
-  - [RTT03-2 Check Reservation Utilization](#rtt03-2-check-reservation-utilization)
-  - [RTT03-3 Check Reservation Recommendations](#rtt03-3-check-reservation-recommendations)
-  - [RTT03-4 Monthly backup report](#rtt03-4-monthly-backup-report)
+  - [RTT03-2 Check Security Recommendations](#rtt03-2-check-security-recommendations)
+  - [RTT03-3 Check Reliability Recommendations](#rtt03-3-check-reliability-recommendations)
+  - [RTT03-4 Check Operational Excellence Recommendations](#rtt03-4-check-operational-excellence-recommendations)
+  - [RTT03-5 Check Performance](#rtt03-5-check-performance-recommendations)
+  - [RTT03-6 Check Reservation Utilization](#rtt03-6-check-reservation-utilization)
+  - [RTT03-7 Check Reservation Recommendations](#rtt03-7-check-reservation-recommendations)
+  - [RTT03-8 Monthly backup report](#rtt03-8-monthly-backup-report)
 - [Escalation Contacts](#escalation-contacts)
 - [Client Contacts](#client-contacts)
 
@@ -44,7 +48,39 @@
 
 [discussion - handling the JIRA ticket]
 
-## RTT03-2 Check Reservation Utilization
+## RTT03-2 Check Security Recommendations
+
+### Access / Permission Level
+
+| Required AAD role | Required RBAC role     |
+|-------------------|------------------------|
+| None              | Reader                 |
+
+## RTT03-3 Check Reliability Recommendations
+
+### Access / Permission Level
+
+| Required AAD role | Required RBAC role     |
+|-------------------|------------------------|
+| None              | Reader                 |
+
+## RTT03-4 Check Operational Excellence Recommendations
+
+### Access / Permission Level
+
+| Required AAD role | Required RBAC role     |
+|-------------------|------------------------|
+| None              | Reader                 |
+
+## RTT03-5 Check Performance Recommendations
+
+### Access / Permission Level
+
+| Required AAD role | Required RBAC role     |
+|-------------------|------------------------|
+| None              | Reader                 |
+
+## RTT03-6 Check Reservation Utilization
 
 ### Access / Permission Level
 
@@ -61,7 +97,7 @@
 
 [decission - ticket handling]
 
-## RTT03-3 Check Reservation Recommendations
+## RTT03-7 Check Reservation Recommendations
 
 ### Access / Permission Level
 
@@ -80,7 +116,7 @@
 
 [decision - ticket handling]
 
-## RTT03-4 Monthly backup report
+## RTT03-8 Monthly backup report
 
 ### Access / Permission Level
 
