@@ -8,6 +8,7 @@
   - [RTT01-2 Check Service Health Status](#rtt01-2-check-service-health-status)
   - [RTT01-3 Check for Alerts](#rtt01-3-check-for-alerts)
   - [RTT01-4 Check Azure AD Connect Health](#rtt01-4-check-azure-active-directory-connect-health)
+  - [RTT01-5 Check Network Condition](rtt01-4-check-network-condition)
 - [Escalation Contacts](#escalation-contacts)
 - [Client Contacts](#client-contacts)
 
@@ -117,6 +118,25 @@ For any alerts, a JIRA ticket should be opened.
 1. Log on to Azure
 2. Navigate to Azure Active Directory
 3. Navigate to Azure AD Connect 
+
+## RTT01-5 Check Network Condition
+
+### Access / Permission Level
+
+| Required AAD role | Required RBAC role     |
+|-------------------|------------------------|
+| None              | Reader                 |
+
+### Steps
+
+1. Log on to Azure
+2. Navigate to Monitor
+3. Navigate to Networks
+4. Check if there are any unavailable or degraded resources
+
+A JIRA ticket should be raised for each identified resource.
+
+[a backlog of any exceptions should be created]
 
 # Escalation Contacts
 
