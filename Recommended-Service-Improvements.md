@@ -88,6 +88,7 @@ A policy compliance tracker will ensure that there is some actual work done on t
 ## Enablement
 
 This is to be decided. This can be either done via Excel sheet shared with the Client, with a markdown table in the Client's squad repo. To be discussed.
+GitHub Project is another option.
 
 # A Priviliged Role Assignment tracker should be created
 
