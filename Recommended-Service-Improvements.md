@@ -66,6 +66,8 @@ Espoecially important during any kind of troubleshooting. From the Managed Servi
 - the workload name
 - the Service Class of a given workload (Low / Medium / High / Critical / People are dying)
 - the primary and secondary contact from the Client side (in case something critical breaks down in the middle of the night, the server needs to be rebooted etc. we need to know whom to contact to receive approvals)
+- CDT managed - to identify if the resources are fully managed by CDT, or whether there is a third party managing this
+- Service Contract number
 
 Ideally, those two tags should be configured on the Resource Group level and inherited by underlying resources.
 
