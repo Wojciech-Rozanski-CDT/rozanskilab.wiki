@@ -129,12 +129,10 @@ _resource "azurerm_monitor_action_group" "ag-ServiceHealthAlerts" {_
   _name                = "ag-ServiceHealthAlerts"_
   _resource_group_name = azurerm_resource_group.rg-AzureAlerts-euw-001.name_
   _short_name          = "SHA"_
-
     _email_receiver {_
     _name          = "SendToRozanski"_
     _email_address = "wr@cloudeteer.de"_
   _}_
-
 _}_
 
 _resource "azurerm_monitor_activity_log_alert" "alert-serviceHealth-global-001" {_
@@ -142,17 +140,13 @@ _resource "azurerm_monitor_activity_log_alert" "alert-serviceHealth-global-001" 
   _resource_group_name = azurerm_resource_group.rg-AzureAlerts-euw-001.name_
   _scopes              = [data.azurerm_subscription.current.id]_
   _description         = "This alert will monitor any Service Health actions"_
-
   _criteria {_
     _category = "ServiceHealth"_
-	
 	_service_health {_
       _locations = var.service_health_locations_
       _services  = var.service_health_services_
     _}_
-	
   _}_
-
   _action {_
     _action_group_id = azurerm_monitor_action_group.ag-ServiceHealthAlerts.id_
   _}_
