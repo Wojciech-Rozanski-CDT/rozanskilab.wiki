@@ -11,6 +11,7 @@
   - [RTT03-6 Check Reservation Utilization](#rtt03-6-check-reservation-utilization)
   - [RTT03-7 Check Reservation Recommendations](#rtt03-7-check-reservation-recommendations)
   - [RTT03-8 Monthly backup report](#rtt03-8-monthly-backup-report)
+  - [RTT03-9 Monthly security posture check](#rtt03-9-monthly-security-posture-check)]
 - [Escalation Contacts](#escalation-contacts)
 - [Client Contacts](#client-contacts)
 
@@ -197,3 +198,23 @@ Proposal:
 12. Upload the exported Excel files to [location]
 
 A JIRA ticket with the summarization should be raised. It should include all ticket numbers reported during the given month for failed backups. 
+
+## RTT03-8 Monthly security posture check
+
+### Access / Permission Level
+
+| Required AAD role | Required RBAC role       |
+|-------------------|--------------------------|
+| None              | Reader / Security Reader |
+
+### Steps
+
+1. Log on to Azure.
+2. (optional) If accessing the portail via a Lighthouse account, set the subscription filter to show subscriptions from the relevant Tenant only.
+3. Navigate to Defender for Cloud.
+4. Navigate to the Security Posture
+5. Record the security posture for each subscription. 
+6. Navigate to the Regulatory Compliance.
+7. Record the number of passed controls.
+
+The records should be kept for tracking in the [enter runbook or excel link here]
