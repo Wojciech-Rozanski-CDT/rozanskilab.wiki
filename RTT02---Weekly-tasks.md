@@ -152,7 +152,7 @@ Included in: Cloud.GO
 If no unassigned resources have been found the ticket can be closed immediately with the appropriate comment.
 In case any unassigned resources are found, the csv should be uploaded and the squad lead and the Client should be notified. The contact on the Customer's side can be found by checking the appropriate tag of the Resource Group in which the unassigned resource is located.
 
-## RTT02-3 Check patch status
+## RTT02-4 Check patch status
 
 Included in: Cloud.PRO Managed Compute
 
