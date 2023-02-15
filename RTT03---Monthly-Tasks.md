@@ -11,7 +11,7 @@
   - [RTT03-6 Check Reservation Utilization](#rtt03-6-check-reservation-utilization)
   - [RTT03-7 Check Reservation Recommendations](#rtt03-7-check-reservation-recommendations)
   - [RTT03-8 Monthly backup report](#rtt03-8-monthly-backup-report)
-  - [RTT03-9 Monthly security posture check](#rtt03-9-monthly-security-posture-check)]
+  - [RTT03-9 Monthly security check](#rtt03-9-monthly-security-check)
 - [Escalation Contacts](#escalation-contacts)
 - [Client Contacts](#client-contacts)
 
@@ -199,7 +199,7 @@ Proposal:
 
 A JIRA ticket with the summarization should be raised. It should include all ticket numbers reported during the given month for failed backups. 
 
-## RTT03-8 Monthly security posture check
+## RTT03-8 Monthly security check
 
 ### Access / Permission Level
 
