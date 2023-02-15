@@ -199,7 +199,7 @@ Proposal:
 
 A JIRA ticket with the summarization should be raised. It should include all ticket numbers reported during the given month for failed backups. 
 
-## RTT03-8 Monthly security check
+## RTT03-9 Monthly security check
 
 ### Access / Permission Level
 
