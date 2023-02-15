@@ -218,3 +218,4 @@ A JIRA ticket with the summarization should be raised. It should include all tic
 7. Record the number of passed controls.
 
 The records should be kept for tracking in the [enter runbook or excel link here]
+Squad Leads should be notified if there are no improvements in the security posture or the regulatory compliance.
