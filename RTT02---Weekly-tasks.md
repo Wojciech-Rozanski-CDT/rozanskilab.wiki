@@ -35,8 +35,6 @@
 
 ## RTT02-1 Check for planned maintenance
 
-Included in: Cloud.GO
-
 ### Access / Permission Level
 
 | Required AAD role | Required RBAC role     |
@@ -54,8 +52,6 @@ Included in: Cloud.GO
 If any planned maintenance is identified, the squad lead should be contaced immediately to ensure proper action is taken.
 
 ## RTT02-2 Check for policy compliance
-
-Included in: To be verfified
 
 ### Access / Permission Level
 
@@ -108,8 +104,6 @@ For any non-compliance resource found, a JIRA ticket dedicated to that resource 
 
 ## RTT02-3 Check for unassigned resources
 
-Included in: Cloud.GO
-
 ### Access / Permission Level
 
 | Required AAD role | Required RBAC role     |
@@ -153,8 +147,6 @@ If no unassigned resources have been found the ticket can be closed immediately 
 In case any unassigned resources are found, the csv should be uploaded and the squad lead and the Client should be notified. The contact on the Customer's side can be found by checking the appropriate tag of the Resource Group in which the unassigned resource is located.
 
 ## RTT02-4 Check patch status
-
-Included in: Cloud.PRO Managed Compute
 
 ### Access / Permission Level
 
