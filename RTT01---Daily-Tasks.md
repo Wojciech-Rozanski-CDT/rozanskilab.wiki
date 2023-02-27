@@ -144,4 +144,17 @@ A JIRA ticket should be raised for each identified resource.
 - Squad Lead
 - Azure Chapter
 
+# Escalation Contacts
+
+- Squad Lead
+- Azure Chapter
+
 # Client Contacts
+
+[Insert Client contacts here]
+
+# Completion Tracker
+
+| Date | RTT01-1 | RTT01-2 | RTT01-3 | RTT01-4 | RTT01-5 |
+|:----:|:-------:|:-------:|:-------:|:-------:|:-------:|
+|      | &check; | &check; | &check; | &check; | &check; | 
