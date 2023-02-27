@@ -23,6 +23,10 @@
 ## For Customers without CDT Lighthouse Onboardiong:
 - [x] Relevant User account in the Customer tenant with the required permissions
 
+# Background
+
+Successful completion of the outlined tasks will ensure that Cloudeteer offers the best possible service as agreed in the [Cloud.GO/Cloud.PRO] Managed Service contract.
+
 # Schedule / Process
 
 * Some of these tasks have to be performed every month starting xxx and going indefinitely until canceled by the customers squad lead.
@@ -219,3 +223,18 @@ A JIRA ticket with the summarization should be raised. It should include all tic
 
 The records should be kept for tracking in the [enter runbook or excel link here]
 Squad Leads should be notified if there are no improvements in the security posture or the regulatory compliance.
+
+# Escalation Contacts
+
+- Squad Lead
+- Azure Chapter
+
+# Client Contacts
+
+[Insert Client contacts here]
+
+# Completion Tracker
+
+| Date | RTT03-1 | RTT03-2 | RTT03-3 | RTT03-4 | RTT03-5 | RTT03-6 | RTT03-7 | RTT03-8 | RTT03-9 |
+|:----:|:-------:|:-------:|:-------:|:-------:|:-------:|:-------:|:-------:|:-------:|:-------:|
+|      | &check; | &check; | &check; | &check; | &check; | &check; | &check; | &check; | &check; | 
