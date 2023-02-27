@@ -22,7 +22,7 @@
 
 # Background
 
-[Description needed]
+Successful completion of the outlined tasks will ensure that Cloudeteer offers the best possible service as agreed in the [Cloud.GO/Cloud.PRO] Managed Service contract.
 
 # Schedule / Process
 
@@ -164,3 +164,18 @@ In case any unassigned resources are found, the csv should be uploaded and the s
 6. Raise a JIRA ticket for any machine found
 
 Important note: It is crucial to have this task completed on Monday due to the fact that, at least with Microsoft, regular patches are released on the second Tuesday of each month. Out-of-band patches are released ahead of schedule. 
+
+# Escalation Contacts
+
+- Squad Lead
+- Azure Chapter
+
+# Client Contacts
+
+[Insert Client contacts here]
+
+# Completion Tracker
+
+| Date | RTT02-1 | RTT02-2 | RTT02-3 | RTT02-4 |
+|:----:|:-------:|:-------:|:-------:|:-------:|
+|      | &check; | &check; | &check; | &check; |
