@@ -18,7 +18,7 @@
 
 # Background
 
-[Description needed]
+Successful completion of the outlined tasks will ensure that Cloudeteer offers the best possible service as agreed in the [Cloud.GO/Cloud.PRO] Managed Service contract.
 
 # Schedule / Process
 
@@ -64,3 +64,18 @@
    - Confirm that all identified changes have a valid JIRA ticket set in the Description.
 
 If any rogue assignments are identified - raise a JIRA ticket and find the cause of it. 
+
+# Escalation Contacts
+
+- Squad Lead
+- Azure Chapter
+
+# Client Contacts
+
+[Insert Client contacts here]
+
+# Completion Tracker
+
+| Date | RTT04-1 |
+|:----:|:-------:|
+|      | &check; |
