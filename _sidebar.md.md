@@ -1,4 +1,12 @@
 # Managed Service
+
+* [Daily Tasks][dailytasks]
+* [Weekly Tasks][weeklytasks]
+* [Monthly Tasks][monthlytasks]
+* [Quarterly Tasks][quarterlytasks]
+
+# Some Other Service
+
 * [Daily Tasks][dailytasks]
 * [Weekly Tasks][weeklytasks]
 * [Monthly Tasks][monthlytasks]
