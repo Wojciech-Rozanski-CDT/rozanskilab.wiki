@@ -6,8 +6,8 @@
 - [Schedule / Process](#schedule--process)
 - [CHECKS](#checks)
   - [RTT02-1 Check for Planned Maintenance](#rtt02-1-check-for-planned-maintenance)
-  - [RTT02-2 Check for unassigned resources](#rtt02-3-check-for-unassigned-resources)
-  - [RTT02-3 Check patch status](#rtt02-4-check-patch-status)
+  - [RTT02-2 Check for unassigned resources](#rtt02-2-check-for-unassigned-resources)
+  - [RTT02-3 Check patch status](#rtt02-3-check-patch-status)
 - [Escalation Contacts](#escalation-contacts)
 - [Client Contacts](#client-contacts)
 
